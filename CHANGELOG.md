@@ -2,6 +2,40 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-09)
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`d129a45`](https://github.com/stdlib-js/stdlib/commit/d129a45fa257bba58b44749f99b2ddd41ad0ee27) - **docs:** fix package path [(#17081)](https://github.com/stdlib-js/stdlib/pull/17081) _(by Philipp Burckhardt)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Philipp Burckhardt
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.2.3">
 
 ## 0.2.3 (2026-02-07)

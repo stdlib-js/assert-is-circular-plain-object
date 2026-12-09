@@ -60,7 +60,7 @@ To view installation and usage instructions specific to each branch build, be su
 ## Usage
 
 ```javascript
-var isCircularPlainObject = require( '@stdlib/assert-is-circular' );
+var isCircularPlainObject = require( '@stdlib/assert-is-circular-plain-object' );
 ```
 
 #### isCircularPlainObject( value )
@@ -90,7 +90,7 @@ bool = isCircularPlainObject( obj );
 <!-- eslint no-undef: "error" -->
 
 ```javascript
-var isCircularPlainObject = require( '@stdlib/assert-is-circular' );
+var isCircularPlainObject = require( '@stdlib/assert-is-circular-plain-object' );
 
 var obj1 = {
     'a': 'beep',
